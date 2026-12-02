@@ -7,7 +7,9 @@ authors = ["Enguerrand DE SMET <https://github.com/dsmtE>"]
 default-run = "advent_of_code"
 
 [dependencies]
+anyhow = "1.0.105"
 aoc_utils = { git = "https://github.com/dsmtE/aoc_utils", features = ["cli"]}
+itertools = "0.15.0"
 
 # Overriding repository URL to work with git submodules
 [patch."https://github.com/dsmtE/aoc_utils"]
