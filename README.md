@@ -9,7 +9,11 @@ IIIIIIIIIII/__\IIIIIIIIIIIIIIIIIIIIIIIIIIIIIII/##
 /__\    |         -    -  ////////// /|XX|\ ##H##   2 
 |_n|     /\              //////////  |_[]_| #@H@#       
         /__\              -       ###@####@###H##
-        |__|                - \IIIIIIIIIIIIIII\##    
+        |__|                - \IIIIIIIIIIIIIII\##       
+                        - []  H  #######@###@###@   3 
+                       - [][] H [] #@#####  ..  .       
+                        []    H  .''''''...'  '' 
+                       [][]   H  ====  ~    ~   ~     
 ```
 
 Check out https://adventofcode.com/2026.
